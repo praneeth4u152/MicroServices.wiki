@@ -14,7 +14,7 @@ eurekha.client.fetch-registry=false
 With this if we start server and access url (https://localhost:port/eurekha) then we will be able to see eurekha dashboard which shows services registered with it
 
 To configure any service to Eurekha add below dependency
-<spring-boot-starter-eurekha>
+<spring-cloud-starter-eurekha>
 @EnableDiscoveryClient: Add this on top of main class
 
 In application.properties
