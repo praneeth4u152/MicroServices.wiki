@@ -18,3 +18,5 @@ public interface FeignProxy{
 }
 
 Then from controller/service call this proxy just like calling a interface rest is taken care and result is same as resttemplate
+@RibbonClient(name="target-application-name") : We add this annotation to the proxy interface inorder to enableribbon to search the target services in eurekha naming server that is getting configured .
+Also add dependency <spring-cloud-starter-ibbon>
