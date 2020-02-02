@@ -40,3 +40,4 @@ Also create a project for Zipkin server and connect the project to eurekha serve
 
 Also add <spring-cloud-sleuth-zipkin> to eurekha server
 @EnableZipkinServer : enables service as zipkin server
+@EnableDiscoveryClient : Makes zipkin server visible to eurekha server
